@@ -7,7 +7,9 @@
 - [ ] Merge your branch into `develop` and push to github.
 
 ## Release
-- [ ] Update `HISTORY.md` with the version number, and ensure it lists the changes since the previous release.
+- [ ] Update `HISTORY.md`
+  - [ ] Update the version number and release date, and ensure it lists the changes since the previous release.
+  - [ ] Use `shasum -a 256 *` to get the SHA-256 checksums. Add these to the file.
 - [ ] Update `package.json` to bump the `ripple-lib` version number.
 - [ ] Merge `develop` into `master` and push to github.*
 - [ ] Create a [release on github](https://github.com/ripple/ripple-lib/releases) with an appropriate tag name (the version number).

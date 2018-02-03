@@ -15,5 +15,6 @@
 - [ ] Ensure that the `build/*` files are what you want to publish to npm (you may wish to delete older versions).
 - [ ] Publish the release to npm with `yarn publish`
 - [ ] Create a [release on github](https://github.com/ripple/ripple-lib/releases) with an appropriate tag name (the version number).
+- [ ] Send an email to [ripple-lib-announce](https://groups.google.com/forum/#!forum/ripple-lib-announce).
 
 *This is important because we have docs telling developers to use `master` to get the latest release.

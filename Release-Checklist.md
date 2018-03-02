@@ -12,7 +12,7 @@
   - [ ] Update the version number and release date, and ensure it lists the changes since the previous release.
   - [ ] Use `shasum -a 256 *` to get the SHA-256 checksums. Add these to the file.
 - [ ] Commit and push to github.
-- [ ] Merge `develop` into `master` and push to github.*
+- [ ] Merge `develop` into `master` (`--ff-only`) and push to github.*
 - [ ] Ensure that the `build/*` files are what you want to publish to npm (you may wish to delete older versions).
 - [ ] Publish the release to npm with `yarn publish`
 - [ ] Create a [release on github](https://github.com/ripple/ripple-lib/releases) with an appropriate tag name (the version number).

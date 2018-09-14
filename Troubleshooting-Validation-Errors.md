@@ -2,7 +2,8 @@
 
 JSON schemas can be found in `src/common/schemas/`.
 
-When a transaction specification does not match a schema, you will receive a `ValidationError`.
+When a transaction specification does not match a schema, you will receive a `ValidationError`. If you get a validation error, check that your transaction matches a specification.
+* Amount values must be specified as strings, e.g. "0.01"
 
 ## Adjustment
 

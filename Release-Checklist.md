@@ -1,6 +1,7 @@
 ## Pre-release
 - [ ] Your changes should be on a branch.
 - [ ] Your changes should have unit tests.
+- [ ] Lint the code with `yarn lint`
 - [ ] Build your code with `yarn build`
 - [ ] Run the unit tests with `yarn test`
 - [ ] Get a full code review.

@@ -1,5 +1,7 @@
 # 1.x.x
 
+- [ ] Add `LastLedgerSequence` as alias for `maxLedgerVersion`
+- [ ] Deprecate `maxLedgerVersion`
 - [ ] Convert tests to TypeScript
 - [ ] Add true integration tests
 - [ ] Handle all TODOs
@@ -14,6 +16,7 @@
 - [ ] Remove deprecated fields
   - [ ] In `Ledger` type: `seqNum`, `totalCoins`, et al.
 - [ ] Rename `counterparty` back to `issuer` (?)
+- [ ] Remove `maxLedgerVersion`
 
 # Done
 

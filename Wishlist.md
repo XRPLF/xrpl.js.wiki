@@ -9,6 +9,7 @@
 - [ ] Better support for amendments
 - [ ] Reduce dependencies
 - [ ] Expose the methods needed to calculate Check IDs "offline"
+- [ ] Update the `RippleAPI Beginners Guide`
 
 # 2.0.0
 

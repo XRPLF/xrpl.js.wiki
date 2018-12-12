@@ -1,1 +1,1 @@
-Hello ripple mkzreport@gmail.com!!!
+Welcome to the ripple-lib wiki!

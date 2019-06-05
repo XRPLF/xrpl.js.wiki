@@ -12,7 +12,6 @@
 - [ ] Better support for amendments
 - [ ] Reduce dependencies
 - [ ] Expose the methods needed to calculate Check IDs "offline"
-- [ ] Update the `RippleAPI Beginners Guide`
 
 # 2.0.0
 
@@ -21,9 +20,11 @@
   - [ ] In `Ledger` type: `seqNum`, `totalCoins`, et al.
 - [ ] Rename `counterparty` back to `issuer` (?)
 - [ ] Remove `maxLedgerVersion`
+- [ ] [Auto-filled sequence should be based on 'current' ledger #999](https://github.com/ripple/ripple-lib/issues/999)
 
 # Done
 
+- [x] Update the `RippleAPI Beginners Guide`
 - [x] Finalize `request()` and avoid validating parameters (validation is performed by rippled)
 - [x] Specify amounts in drops (0.000001 XRP), like the `rippled` API (Machinomy works with Ether similarly, specifying amounts in `Wei` and using `web3`'s `toWei` function)
 - [x] Increase parity with rippled (see Google doc)

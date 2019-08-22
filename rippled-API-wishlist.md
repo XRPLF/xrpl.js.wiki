@@ -1,0 +1,4 @@
+These improvements to the rippled API would also benefit ripple-lib. We can, in advance, prepare PRs that would use the new behavior, prior to their implementation in rippled.
+
+- txnNotFound Error should include which ledger versions it searched [#2924](https://github.com/ripple/rippled/issues/2924)
+- fail_hard is not working as described [#2847](https://github.com/ripple/rippled/issues/2847)

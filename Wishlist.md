@@ -15,6 +15,7 @@
 
 # 2.0.0
 
+- [ ] Remove the use of XRP; use drops instead
 - [ ] Bump compile target to "es2017" (revert https://github.com/ripple/ripple-lib/pull/1071) - this drops support for Node v6
 - [ ] Combine `getAccountInfo` and `getSettings`
 - [ ] Remove deprecated fields

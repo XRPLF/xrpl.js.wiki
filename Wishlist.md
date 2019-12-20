@@ -24,6 +24,7 @@
 - [ ] Remove `maxLedgerVersion`
 - [ ] [Auto-filled sequence should be based on 'current' ledger #999](https://github.com/ripple/ripple-lib/issues/999)
 - [ ] Any methods not specific to an instance of RippleAPI should be made into static methods
+- [ ] Remove dependence on jsonschema and lean on rippled input validation
 
 # Done
 

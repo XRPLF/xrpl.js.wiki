@@ -11,7 +11,6 @@
 - [ ] Update `package.json` to bump the `ripple-lib` version number.
 - [ ] Update `HISTORY.md`
   - [ ] Update the version number and release date, and ensure it lists the changes since the previous release.
-  - [ ] Use `shasum -a 256 *` to get the SHA-256 checksums. Add these to the file.
 - [ ] Commit and push to github.
 - [ ] If this is not a beta release: Merge `develop` into `master` (`--ff-only`) and push to github.*
 - [ ] Ensure that the `build/*` files are what you want to publish to npm (you may wish to delete older versions).

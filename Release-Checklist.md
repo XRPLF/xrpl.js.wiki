@@ -16,6 +16,6 @@
 - [ ] Publish the release to npm with `yarn publish`
 - [ ] Create a [release on github](https://github.com/ripple/ripple-lib/releases) with an appropriate tag name (the version number). Upload and include files for the browser build of ripple-lib.
 - [ ] Send an email to [ripple-lib-announce](https://groups.google.com/forum/#!forum/ripple-lib-announce).
-- [ ] Open a PR to update the docs ([example](https://github.com/ripple/ripple-dev-portal/pull/508)).
+- [ ] Open a PR to update the docs if docs were modified ([example](https://github.com/ripple/ripple-dev-portal/pull/508)).
 
 *This is important because we have docs telling developers to use `master` to get the latest release.

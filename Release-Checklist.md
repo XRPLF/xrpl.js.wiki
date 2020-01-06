@@ -13,7 +13,6 @@
   - [ ] Update the version number and release date, and ensure it lists the changes since the previous release.
 - [ ] Commit and push to github.
 - [ ] If this is not a beta release: Merge `develop` into `master` (`--ff-only`) and push to github.*
-- [ ] Ensure that the `build/*` files are what you want to publish to npm (you may wish to delete older versions).
 - [ ] Publish the release to npm with `yarn publish`
 - [ ] Create a [release on github](https://github.com/ripple/ripple-lib/releases) with an appropriate tag name (the version number). Upload and include files for the browser build of ripple-lib.
 - [ ] Send an email to [ripple-lib-announce](https://groups.google.com/forum/#!forum/ripple-lib-announce).

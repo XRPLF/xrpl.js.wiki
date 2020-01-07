@@ -35,3 +35,5 @@
 - [x] Increase parity with rippled (see Google doc)
 
 # Won't Do
+
+- [ ] Expose the methods needed to calculate Check IDs "offline"(do only if Checks are expected to be enabled on Mainnet)

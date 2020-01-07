@@ -11,7 +11,6 @@
 - [ ] [TypeDoc](http://typedoc.org/) documentation ([example](https://machinomy.com/documentation/api/classes/_index_.machinomy.html))
 - [ ] Better support for amendments
 - [ ] Reduce dependencies
-- [ ] Expose the methods needed to calculate Check IDs "offline"
 
 # 2.0.0
 
@@ -25,6 +24,8 @@
 - [ ] [Auto-filled sequence should be based on 'current' ledger #999](https://github.com/ripple/ripple-lib/issues/999)
 - [ ] Any methods not specific to an instance of RippleAPI should be made into static methods
 - [ ] Remove dependence on jsonschema and lean on rippled input validation
+- [ ] [Always use tfFullyCanonicalSig #1028](https://github.com/ripple/ripple-lib/pull/1028)
+- [ ] Reduce instances of address/tag (require use of X-address format)
 
 # Done
 
@@ -32,3 +33,5 @@
 - [x] Finalize `request()` and avoid validating parameters (validation is performed by rippled)
 - [x] Specify amounts in drops (0.000001 XRP), like the `rippled` API (Machinomy works with Ether similarly, specifying amounts in `Wei` and using `web3`'s `toWei` function)
 - [x] Increase parity with rippled (see Google doc)
+
+# Won't Do

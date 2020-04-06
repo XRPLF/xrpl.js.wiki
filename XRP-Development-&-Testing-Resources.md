@@ -1,9 +1,9 @@
-## Test Net
+## Testnet
 
-* [XRP Test Net Faucet](https://developers.ripple.com/xrp-test-net-faucet.html)
-* [Running an XRP Test Net node](https://github.com/ripple/rippled/wiki/Running-an-XRP-Test-Net-node)
-* [Data API, Test Net](https://testnet.data.api.ripple.com/v2/)
+* [XRP Testnet and Devnet Faucets](https://xrpl.org/xrp-testnet-faucet.html)
+* [Running an XRP Testnet node](https://github.com/ripple/rippled/wiki/Running-an-XRP-Testnet-node)
+* [Data API for Testnet](https://testnet.data.api.ripple.com/v2/)
 
-## Main Net
+## Mainnet
 
-* [Data API, Main Net](https://data.ripple.com/v2)
+* [Data API for Mainnet](https://data.ripple.com/v2)

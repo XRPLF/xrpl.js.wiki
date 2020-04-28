@@ -25,6 +25,7 @@
 - [ ] [Always use tfFullyCanonicalSig #1028](https://github.com/ripple/ripple-lib/pull/1028)
 - [ ] Reduce instances of address/tag (require use of X-address format)
 - [ ] [Rename from ripple-lib to xrpl-lib?](https://github.com/ripple/ripple-lib/pull/1141#discussion_r364421949)
+- [ ] Remove deprecated fields from `submit` ([resultCode and resultMessage](https://xrpl.org/rippleapi-reference.html#return-value-42))
 
 # Done
 

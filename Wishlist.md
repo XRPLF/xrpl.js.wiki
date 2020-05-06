@@ -14,6 +14,7 @@
 
 - [ ] Improve heartbeat/reconnect behavior
 - [ ] Automatically connect if not connected (reduce 1 line of code: no need to call api.connect)
+- [ ] Remove "RippleAPI" wrapper object and export all methods directly
 - [ ] Remove the use of XRP; use drops instead
 - [ ] Bump compile target to "es2017" (revert https://github.com/ripple/ripple-lib/pull/1071) - this drops support for Node v6
 - [ ] Combine `getAccountInfo` and `getSettings`

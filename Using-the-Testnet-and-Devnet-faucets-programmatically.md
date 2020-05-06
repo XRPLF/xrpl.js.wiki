@@ -1,0 +1,1 @@
+curl -X POST https://faucet.altnet.rippletest.net/accounts

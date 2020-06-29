@@ -9,6 +9,7 @@
 - [ ] [TypeDoc](http://typedoc.org/) documentation ([example](https://machinomy.com/documentation/api/classes/_index_.machinomy.html))
 - [ ] Better support for amendments
 - [ ] Reduce dependencies
+- [ ] Expose the methods needed to calculate Check IDs "offline"
 
 # 2.0.0
 
@@ -38,7 +39,3 @@
 - [x] Increase parity with rippled (see Google doc)
 - [x] Add support for "packed" address format (X-address format)
 - [x] Convert tests to TypeScript
-
-# Won't Do
-
-- [ ] Expose the methods needed to calculate Check IDs "offline" (do only if Checks are expected to be enabled on Mainnet)

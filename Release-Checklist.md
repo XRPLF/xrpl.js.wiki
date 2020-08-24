@@ -24,7 +24,8 @@
 
         yarn publish
 
-- [ ] Create a [release on github](https://github.com/ripple/ripple-lib/releases) with an appropriate tag name (the version number). Upload and include files for the browser build of ripple-lib.
+- [ ] Create a [release on github](https://github.com/ripple/ripple-lib/releases) with an appropriate tag name (the version number). 
+  - [ ] Upload and include files for the browser build of ripple-lib, including the pre-built and minified versions ([#1310](https://github.com/ripple/ripple-lib/issues/1310)).
 - [ ] Send an email to [ripple-lib-announce](https://groups.google.com/forum/#!forum/ripple-lib-announce).
 - [ ] Open a PR to update the docs if docs were modified ([example](https://github.com/ripple/ripple-dev-portal/pull/508)).
 

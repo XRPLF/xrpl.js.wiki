@@ -13,6 +13,8 @@
 
 # 2.0.0
 
+- [ ] Remove lodash
+- [ ] Use semicolons
 - [ ] Improve heartbeat/reconnect behavior
 - [ ] Automatically connect if not connected (reduce 1 line of code: no need to call api.connect)
 - [ ] Remove "RippleAPI" wrapper object and export all methods directly
@@ -25,7 +27,7 @@
 - [ ] Remove `maxLedgerVersion`
 - [ ] [Auto-filled sequence should be based on 'current' ledger #999](https://github.com/ripple/ripple-lib/issues/999)
 - [ ] Any methods not specific to an instance of RippleAPI should be made into static methods
-- [ ] Remove dependence on jsonschema and lean on rippled input validation
+- [ ] Remove dependence on jsonschema; rely on rippled input validation
 - [ ] [Always use tfFullyCanonicalSig #1028](https://github.com/ripple/ripple-lib/pull/1028)
 - [ ] Reduce instances of address/tag (require use of X-address format)
 - [ ] [Rename from ripple-lib to xrpl-lib?](https://github.com/ripple/ripple-lib/pull/1141#discussion_r364421949)

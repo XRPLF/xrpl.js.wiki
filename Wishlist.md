@@ -14,6 +14,7 @@
 
 # 2.0.0
 
+- [ ] Remove unnecessary subscriptions (subscribe on-demand)
 - [ ] Remove lodash
 - [ ] Use semicolons
 - [ ] Improve heartbeat/reconnect behavior

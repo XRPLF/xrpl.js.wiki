@@ -10,7 +10,7 @@
 - [ ] Better support for amendments
 - [ ] Reduce dependencies
 - [ ] Expose the methods needed to calculate Check IDs "offline"
-- [ ] Export types directly (`import { Prepare } from 'ripple-lib/dist/npm/transaction/types'` -> `import { Prepare } from 'ripple-lib`)
+- [ ] Export types directly (`import { Prepare } from 'ripple-lib/dist/npm/transaction/types'` -> `import { Prepare } from 'ripple-lib'`)
 
 # 2.0.0
 

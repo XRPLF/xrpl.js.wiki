@@ -1,2 +1,8 @@
 - [Get XRPL JSON data from TX hash.](https://hash.xrp.fans/) (Vercel Lambda) - [Source](https://github.com/WietseWind/xrpl-tx-json-web)
 - xrpintel API - transaction lookup: GET `https://xrpintel.com/tx/<tx_hash>`
+- [XRPL Binary Visualizer](https://richardah.github.io/xrpl-binary-visualizer/) - [Source](https://github.com/richardah/xrpl-binary-visualizer) - ideas:
+  - add a hover-to-decode on payload fields, with the payload being broken down further in the same style the whole object
+  - maybe make it clickable actually and you can expand or collapse payload bytes into the same explanatory style
+  - add a base64->hex decoder and a json parser: some things like manifest json come as a json containing base64 and b58 encoded fields; add decoding for all of that
+  - enable the decoder to ingest and inspect any object type used in rippled, and also detect if something is likely to be a hash rather than an object
+  - give a warning if output is spurious (e.g. the state machine didn't end cleanly with 0 bytes remaining)

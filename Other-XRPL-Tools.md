@@ -1,1 +1,2 @@
 - [Get XRPL JSON data from TX hash.](https://hash.xrp.fans/) (Vercel Lambda) - [Source](https://github.com/WietseWind/xrpl-tx-json-web)
+- xrpintel API - transaction lookup: GET `https://xrpintel.com/tx/<tx_hash>`

@@ -7,5 +7,6 @@
     - maybe make it clickable actually and you can expand or collapse payload bytes into the same explanatory style
     - enable the decoder to ingest and inspect any object type used in rippled, and also detect if something is likely to be a hash rather than an object
     - give a warning if output is spurious (e.g. the state machine didn't end cleanly with 0 bytes remaining)
+  - Example: paste entire json from https://vl.ripple.com/
 - [XRP Ledger Validator Manifest Tools](https://github.com/wilsonianb/xrp-manifest-tools)
 - [XRPL Transaction Data fetcher](https://github.com/XRPL-Labs/XrplTxData)

@@ -22,7 +22,3 @@ Network participants are unlikely to trust validators without knowing who is ope
 * [Validator Domain Verification, Ripple Dev Portal](https://developers.ripple.com/run-rippled-as-a-validator.html#domain-verification)
 
 The Validator Registry verifies these domains and lists them with the validators.
-
-## Community Resources
-
-* [Mini Validator List](https://minivalist.cinn.app/)

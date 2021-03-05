@@ -11,6 +11,8 @@
 - [ ] Reduce dependencies
 - [ ] Expose the methods needed to calculate Check IDs "offline"
 - [ ] Export types directly (`import { Prepare } from 'ripple-lib/dist/npm/transaction/types'` -> `import { Prepare } from 'ripple-lib'`)
+- [ ] `deriveAddress` docs: add input/output examples; indicate that this returns a classic address
+- [ ] `deriveAddress` (and others) -> make static methods (no need to create `new RippleAPI()` first)
 
 # 2.0.0
 

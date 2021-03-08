@@ -13,6 +13,7 @@
 - [ ] Export types directly (`import { Prepare } from 'ripple-lib/dist/npm/transaction/types'` -> `import { Prepare } from 'ripple-lib'`)
 - [ ] `deriveAddress` docs: add input/output examples; indicate that this returns a classic address
 - [ ] `deriveAddress` (and others) -> make static methods (no need to create `new RippleAPI()` first)
+- [ ] Make AccountDelete easier to use, and automatically use the correct fee (see https://github.com/ripple/ripple-lib/issues/1379 )
 
 # 2.0.0
 

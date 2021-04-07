@@ -47,6 +47,7 @@
 - [ ] [Rename from ripple-lib to xrpl-lib?](https://github.com/ripple/ripple-lib/pull/1141#discussion_r364421949)
 - [ ] Remove deprecated fields from `submit` ([resultCode and resultMessage](https://xrpl.org/rippleapi-reference.html#return-value-42))
 - [ ] Turn https://github.com/ripple/ripple-lib/issues/1094 into documentation
+- [ ] Remove prepare* methods in favor of using the rippled API
 
 # Done
 

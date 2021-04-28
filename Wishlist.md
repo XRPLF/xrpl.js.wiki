@@ -15,6 +15,7 @@
 - [ ] `deriveAddress` (and others) -> make static methods (no need to create `new RippleAPI()` first)
 - [ ] Make AccountDelete easier to use, and automatically use the correct fee (see https://github.com/ripple/ripple-lib/issues/1379 )
 - [ ] [Improve docs for how to use admin_user and admin_password](https://github.com/ripple/ripple-lib/issues/1377)
+- [ ] Move deprecated content off https://xrpl.org/rippleapi-reference.html and to a markdown file in the repo (with a link)
 
 # 2.0.0
 

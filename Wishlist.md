@@ -16,6 +16,7 @@
 - [ ] Make AccountDelete easier to use, and automatically use the correct fee (see https://github.com/ripple/ripple-lib/issues/1379 )
 - [ ] [Improve docs for how to use admin_user and admin_password](https://github.com/ripple/ripple-lib/issues/1377)
 - [ ] Move deprecated content off https://xrpl.org/rippleapi-reference.html and to a markdown file in the repo (with a link)
+- [ ] In the documentation of the account and incremental reserve values: They're documented as returned by server_info & server_state, but there's no mention on https://xrpl.org/reserves.html that they can be obtained from the network. We should make it clear, throughout the docs and tutorials, that the reserves should be retrieved from the network. They can change at any time (based on a vote of the validators)
 
 # 2.0.0
 

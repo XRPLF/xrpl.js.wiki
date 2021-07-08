@@ -41,8 +41,7 @@
 - [ ] Remove deprecated fields
   - [ ] In `Ledger` type: `seqNum`, `totalCoins`, et al.
 - [ ] Rename `counterparty` back to `issuer` (?)
-- [ ] Remove `maxLedgerVersion`
-- [ ] [Auto-filled sequence should be based on 'current' ledger #999](https://github.com/ripple/ripple-lib/issues/999)
+- [ ] Remove `maxLedgerVersion` (use `LastLedgerSequence` instead)
 - [ ] Any methods not specific to an instance of RippleAPI should be made into static methods
 - [ ] Remove dependence on jsonschema; rely on rippled input validation
 - [ ] [Always use tfFullyCanonicalSig #1028](https://github.com/ripple/ripple-lib/pull/1028)
@@ -60,3 +59,4 @@
 - [x] Increase parity with rippled (see Google doc)
 - [x] Add support for "packed" address format (X-address format)
 - [x] Convert tests to TypeScript
+- [x] [Auto-filled sequence should be based on 'current' ledger #999](https://github.com/ripple/ripple-lib/issues/999) (fixed in ripple-lib 1.9.6)

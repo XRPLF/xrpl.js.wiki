@@ -18,6 +18,7 @@
 - [ ] Move deprecated content off https://xrpl.org/rippleapi-reference.html and to a markdown file in the repo (with a link)
 - [ ] In the documentation of the account and incremental reserve values: They're documented as returned by server_info & server_state, but there's no mention on https://xrpl.org/reserves.html that they can be obtained from the network. We should make it clear, throughout the docs and tutorials, that the reserves should be retrieved from the network. They can change at any time (based on a vote of the validators)
 - [ ] Improve docs + add examples of how to use TypeScript definitions https://github.com/ripple/ripple-lib/issues/1433
+- [ ] Fix the way that things are exported: `import { isValidAddress } from 'ripple-lib/dist/npm/common/schema-validator'` should be just `import { isValidAddress } from 'ripple-lib'`
 
 # 2.0.0
 

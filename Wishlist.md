@@ -22,6 +22,9 @@
 
 # 2.0.0
 
+- [ ] Rename the `Amount` field in responses (when looking at txs) to protect developers from the partial payments exploit
+- [ ] `Amount` can appear and be used from a lot of different places, so think a bit about it and make sure all cases are covered
+
 ## API
 - [ ] Replace getTransactions with account_tx + parser
   - By default, getTransactions returns `MissingLedgerHistoryError: Server is missing ledger history in the specified range` when used with a non-full-history server. This is confusing (since no range was specified) and not very useful (since most servers are not full history servers)

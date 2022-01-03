@@ -2,9 +2,9 @@ Our goal is to expand the size and diversity of the XRP Ledger network by enabli
 
 We aim to create a network where validating participants are well-known and respected by gathering and publicizing identity information of validators, in addition to performance statistics.
 
-* [Validator Registry](https://xrpcharts.ripple.com/#/validators)
+* [Validator Registry](https://xrpcharts.ripple.com/#/validators) (DEPRECATED)
 
-The Validator Registry gathers and publishes data for all network validators, enabling rippled operators to determine which validators to trust. An API is also available: https://data.ripple.com/v2/network/validators
+The Validator Registry gathers and publishes data for all network validators, enabling rippled operators to determine which validators to trust. An API is also available: https://data.ripple.com/v2/network/validators (DEPRECATED)
 
 Running rippled involves selecting a list of trusted validators. There are two primary factors in determining validator trustworthiness: performance and operator identity.
 
@@ -19,6 +19,6 @@ The Validator Registry provides metrics for each validator based on uptime and n
 
 Network participants are unlikely to trust validators without knowing who is operating them. To address this concern, validator operators can associate their validator with an internet domain that they operate.
 
-* [Validator Domain Verification, Ripple Dev Portal](https://developers.ripple.com/run-rippled-as-a-validator.html#domain-verification)
+* [Validator Domain Verification, XRPL.org](https://xrpl.org/run-rippled-as-a-validator.html#6-provide-domain-verification)
 
-The Validator Registry verifies these domains and lists them with the validators.
+Various validator registries verify these domains and list them with the validators.

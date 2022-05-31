@@ -30,6 +30,6 @@
   - [ ] `open build` -> drag files to GitHub
 - [ ] Send an email to [xrpl-announce](https://groups.google.com/g/xrpl-announce).
 
-For ripple-lib, push to both ripple-lib and xrpl. For xrpl, use `--tag 1.x` for ripple-lib releases.
+For ripple-lib, push to both ripple-lib and xrpl. For xrpl, use `--tag 1.x` for ripple-lib releases; [here's why](https://blog.greenkeeper.io/one-simple-trick-for-javascript-package-maintainers-to-avoid-breaking-their-user-s-software-and-to-6edf06dc5617).
 - https://www.npmjs.com/package/ripple-lib
 - https://www.npmjs.com/package/xrpl

@@ -13,7 +13,7 @@
   - [ ] Update the version number and release date, and ensure it lists the changes since the previous release.
   - [ ] Use `shasum -a 256 build/*` to get the SHA-256 checksums. Add these to the file.
 - [ ] Commit and push to github.
-- [ ] If this is not a beta release: Merge `develop` into `master` (`--ff-only`) and push to github. This is important because we have docs telling developers to use `master` to get the latest release.
+- [ ] If this is not a beta release: Merge `develop` into `master` (`--ff-only`) and push to github. This is important because we have docs telling developers to use `master` to get the latest release. (No longer applies to ripple-lib.)
 - [ ] Publish the release to npm.
   - [ ] If this is a beta release, use:
 

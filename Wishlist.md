@@ -36,21 +36,19 @@
 - [ ] Improve heartbeat/reconnect behavior - clean up code for e.g. faucet app
 
 ## Other
-- [ ] Remove lodash
-- [ ] Use semicolons
-- [ ] Remove "RippleAPI" wrapper object and export all methods directly
+- [x] Remove lodash
 - [ ] Remove the use of XRP; use drops instead
-- [ ] Bump compile target to "es2017" (revert https://github.com/ripple/ripple-lib/pull/1071) - this drops support for Node v6
+- [x] Bump compile target to "es2017" (revert https://github.com/ripple/ripple-lib/pull/1071) - this drops support for Node v6
 - [ ] Combine `getAccountInfo` and `getSettings`
 - [ ] Remove deprecated fields
   - [ ] In `Ledger` type: `seqNum`, `totalCoins`, et al.
 - [ ] Rename `counterparty` back to `issuer` (?)
 - [ ] Remove `maxLedgerVersion` (use `LastLedgerSequence` instead)
-- [ ] Any methods not specific to an instance of RippleAPI should be made into static methods
-- [ ] Remove dependence on jsonschema; rely on rippled input validation
-- [ ] [Always use tfFullyCanonicalSig #1028](https://github.com/ripple/ripple-lib/pull/1028)
+- [x] Any methods not specific to an instance of RippleAPI should be made into static methods
+- [x] Remove dependence on jsonschema; rely on rippled input validation
+- [x] [Always use tfFullyCanonicalSig #1028](https://github.com/ripple/ripple-lib/pull/1028)
 - [ ] Reduce instances of address/tag (require use of X-address format)
-- [ ] [Rename from ripple-lib to xrpl-lib?](https://github.com/ripple/ripple-lib/pull/1141#discussion_r364421949)
+- [x] [Rename from ripple-lib to xrpl](https://github.com/ripple/ripple-lib/pull/1141#discussion_r364421949)
 - [ ] Remove deprecated fields from `submit` ([resultCode and resultMessage](https://xrpl.org/rippleapi-reference.html#return-value-42))
 - [ ] Turn https://github.com/ripple/ripple-lib/issues/1094 into documentation
 - [ ] Remove prepare* methods in favor of using the rippled API
